@@ -1,0 +1,83 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Palazoğlu İş Elbiseleri - Kaliteli ve Güvenli Kıyafetler</title>
+  <link href="https://cdn.jsdelivr.net/npm/tailwindcss@2.2.19/dist/tailwind.min.css" rel="stylesheet">
+</head>
+<body class="bg-gray-50 font-sans">
+  <header class="bg-indigo-800 text-white p-4 text-center shadow-lg">
+    <h1 class="text-4xl font-bold">Palazoğlu İş Elbiseleri</h1>
+    <p class="mt-2 text-lg">Güvenli, Dayanıklı ve Şık İş Kıyafetleri – Sizin İşiniz, Bizim Önceliğimiz!</p>
+  </header>
+  <nav class="bg-indigo-700 text-white p-2 text-center">
+    <a href="#anasayfa" class="mx-4 hover:underline">Ana Sayfa</a>
+    <a href="#urunler" class="mx-4 hover:underline">Ürünler</a>
+    <a href="#hakkimizda" class="mx-4 hover:underline">Hakkımızda</a>
+    <a href="#iletisim" class="mx-4 hover:underline">İletişim</a>
+  </nav>
+  <main class="max-w-6xl mx-auto mt-8 p-4">
+    <section id="anasayfa" class="bg-white rounded-lg shadow-md p-6 mb-8">
+      <p>Palazoğlu İş Elbiseleri ile inşaat, restoran, fabrika ne olursa olsun, kaliteli üniformalar kapınıza gelsin. Alev almaz tulumdan softshell polara kadar her şey burada! İşinizi büyütürken çalışanlarınızı da koruyun.</p>
+    </section>
+    
+    <section id="urunler" class="mb-8">
+      <h2 class="text-2xl font-semibold mb-6 text-indigo-800 text-center">Popüler Ürünler</h2>
+      <div class="grid grid-cols-1 md:grid-cols-3 gap-6">
+        <div class="bg-white rounded-lg shadow-md p-4 text-center">
+          <img src="https://via.placeholder.com/300x200?text=Alev+Almaz+Tulum" alt="Alev Almaz İş Tulumu" class="w-full h-48 object-cover rounded-t-lg mb-2">
+          <h3 class="text-xl font-bold mb-2">Alev Almaz İş Tulumu</h3>
+          <p class="text-gray-600 mb-2">İnşaat ve fabrika için ideal, reflektif bantlı.</p>
+          <p class="text-2xl font-bold text-indigo-600">249 TL</p>
+          <button class="mt-2 bg-indigo-600 text-white px-4 py-2 rounded hover:bg-indigo-700">Sepete Ekle</button>
+        </div>
+        <div class="bg-white rounded-lg shadow-md p-4 text-center">
+          <img src="https://via.placeholder.com/300x200?text=Garson+Önlüğü" alt="Garson Önlüğü Seti" class="w-full h-48 object-cover rounded-t-lg mb-2">
+          <h3 class="text-xl font-bold mb-2">Garson Önlüğü Seti</h3>
+          <p class="text-gray-600 mb-2">Restoranlar için şık ve leke tutmaz kumaş.</p>
+          <p class="text-2xl font-bold text-indigo-600">149 TL</p>
+          <button class="mt-2 bg-indigo-600 text-white px-4 py-2 rounded hover:bg-indigo-700">Sepete Ekle</button>
+        </div>
+        <div class="bg-white rounded-lg shadow-md p-4 text-center">
+          <img src="https://via.placeholder.com/300x200?text=Softshell+Polar+Yeşil" alt="Softshell Polar Yeşil" class="w-full h-48 object-cover rounded-t-lg mb-2">
+          <h3 class="text-xl font-bold mb-2">Softshell Polar - Yeşil</h3>
+          <p class="text-gray-600 mb-2">Soğuk havalara karşı su geçirmez, nefes alabilen.</p>
+          <p class="text-2xl font-bold text-indigo-600">349 TL</p>
+          <button class="mt-2 bg-indigo-600 text-white px-4 py-2 rounded hover:bg-indigo-700">Sepete Ekle</button>
+        </div>
+        <div class="bg-white rounded-lg shadow-md p-4 text-center">
+          <img src="https://via.placeholder.com/300x200?text=Softshell+Polar+Mavi" alt="Softshell Polar Mavi" class="w-full h-48 object-cover rounded-t-lg mb-2">
+          <h3 class="text-xl font-bold mb-2">Softshell Polar - Mavi</h3>
+          <p class="text-gray-600 mb-2">Soğuk havalara karşı su geçirmez, nefes alabilen.</p>
+          <p class="text-2xl font-bold text-indigo-600">349 TL</p>
+          <button class="mt-2 bg-indigo-600 text-white px-4 py-2 rounded hover:bg-indigo-700">Sepete Ekle</button>
+        </div>
+        <div class="bg-white rounded-lg shadow-md p-4 text-center">
+          <img src="https://via.placeholder.com/300x200?text=Softshell+Polar+Kırmızı" alt="Softshell Polar Kırmızı" class="w-full h-48 object-cover rounded-t-lg mb-2">
+          <h3 class="text-xl font-bold mb-2">Softshell Polar - Kırmızı</h3>
+          <p class="text-gray-600 mb-2">Soğuk havalara karşı su geçirmez, nefes alabilen.</p>
+          <p class="text-2xl font-bold text-indigo-600">349 TL</p>
+          <button class="mt-2 bg-indigo-600 text-white px-4 py-2 rounded hover:bg-indigo-700">Sepete Ekle</button>
+        </div>
+      </div>
+    </section>
+    
+    <section id="hakkimizda" class="bg-white rounded-lg shadow-md p-6 mb-8">
+      <h2 class="text-2xl font-semibold mb-4 text-indigo-800">Hakkımızda</h2>
+      <p>Palazoğlu İş Elbiseleri, yılların tecrübesiyle kaliteli iş kıyafetleri üretiyor. Topaloğlu gibi markalardan ilhamla, firmanıza özel tasarımlar sunuyoruz. Toptan veya perakende, her türlü ihtiyacınıza hazırız.</p>
+    </section>
+  </main>
+  <footer id="iletisim" class="bg-indigo-800 text-white text-center p-4 mt-8">
+    <p>&copy; 2025 Palazoğlu İş Elbiseleri. Tüm hakları saklıdır. İletişim: info@palazoglu.com | 0551 928 30 40</p>
+  </footer>
+  
+  <script>
+    document.querySelectorAll('button').forEach(btn => {
+      btn.addEventListener('click', () => {
+        alert('Ürün sepete eklendi!');
+      });
+    });
+  </script>
+</body>
+</html>
